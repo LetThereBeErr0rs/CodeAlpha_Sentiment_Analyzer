@@ -1,0 +1,21 @@
+ticker,source,text,yahoo_esg_score,cleaned_text,word_count,sent_score,sentiment_category
+AAPL,news,3 ESG Stocks for Ethical and Profitable Investing in 2025,,3 esg stocks for ethical and profitable investing in 2025,10,0.2,Positive
+AAPL,news,"Apple Stock After Hours on December 11, 2025: Epic Ruling, AI Bets and What to Watch Before Friday’s Open",,"apple stock after hours on december 11, 2025: epic ruling, ai bets and what to watch before friday’s open",19,0.05,Neutral
+AAPL,news,"ESG Investing Remains Popular Despite Bear Market In Stocks, Political Headwinds",,"esg investing remains popular despite bear market in stocks, political headwinds",11,0.3,Positive
+AAPL,news,3 ESG Stocks to Add to Your Portfolio for Sustainable Returns in 2026,,3 esg stocks to add to your portfolio for sustainable returns in 2026,13,0.0,Neutral
+AAPL,news,Apple's new executive bonus formula is designed for the fast-changing world we live in,,apple's new executive bonus formula is designed for the fast-changing world we live in,14,0.13636363636363635,Positive
+MSFT,news,"MOTE a Combination of ESG, Wide Moats",,"mote a combination of esg, wide moats",7,-0.1,Negative
+MSFT,news,Schneider Electric Recognized for Continued Sustainability Leadership Across Leading ESG Ratings in 2025,,schneider electric recognized for continued sustainability leadership across leading esg ratings in 2025,13,0.0,Neutral
+MSFT,news,Jolly Green Giants: The 7 Best ESG Stocks to Buy Now,,jolly green giants: the 7 best esg stocks to buy now,11,0.4,Positive
+MSFT,news,Global Sustainable Funds Outperform Year to Date,,global sustainable funds outperform year to date,7,0.0,Neutral
+MSFT,news,"Microsoft Is Best ESG Company, Checks Boxes For Environmental, Social, Governance",,"microsoft is best esg company, checks boxes for environmental, social, governance",11,0.5166666666666667,Positive
+XOM,news,"ESG Investing: What It Is, How It Works, and Why It Matters",,"esg investing: what it is, how it works, and why it matters",12,0.0,Neutral
+XOM,news,Mining’s top ten ESG trends for 2024,,mining’s top ten esg trends for 2024,7,0.25,Positive
+XOM,news,Horizons Solutions: Industry Materiality Matrices,,horizons solutions: industry materiality matrices,5,0.0,Neutral
+XOM,news,Key 2024 sustainability trends driving the year ahead,,key 2024 sustainability trends driving the year ahead,8,0.0,Neutral
+XOM,news,Future of Cement: Low-Carbon Technologies and Sustainable Alternatives,,future of cement: low-carbon technologies and sustainable alternatives,8,0.0,Neutral
+TSLA,news,Tesla Shareholders Call for More Transparency and Accountability Around Water,,tesla shareholders call for more transparency and accountability around water,10,0.5,Positive
+TSLA,news,Why Tesla was kicked out of the S&P 500's ESG index,,why tesla was kicked out of the s&p 500's esg index,11,0.0,Neutral
+TSLA,news,Elon Musk slams S&P Global ESG scores for giving Malboro a HIGHER investment rating than Tesla,,elon musk slams s&p global esg scores for giving malboro a higher investment rating than tesla,16,0.125,Positive
+TSLA,news,Greater ESG rating consistency could encourage sustainable investments,,greater esg rating consistency could encourage sustainable investments,8,0.5,Positive
+TSLA,news,“This is a warning shot”: what businesses must learn from Tesla’s ESG crisis,,“this is a warning shot”: what businesses must learn from tesla’s esg crisis,13,0.0,Neutral

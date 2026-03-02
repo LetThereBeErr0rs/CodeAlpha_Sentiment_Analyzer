@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+edgartools
+yfinance
+pandas
+numpy
+textblob
+streamlit
+matplotlib
+seaborn
